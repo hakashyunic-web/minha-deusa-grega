@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minha Deusa Grega 💗</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    min-height: 100vh;
+    padding: 25px 15px;
+    background: linear-gradient(145deg,#3b102e,#a83270,#f49abb);
+    color: white;
+    font-family: 'Poppins',sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hearts {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.heart {
+    position: absolute;
+    bottom: -30px;
+    color: #ffd1e5;
+    animation: float 9s linear infinite;
+    opacity: 0;
+}
+
+@keyframes float {
+    0% { transform: translateY(0) rotate(0); opacity: 0; }
+    20% { opacity: .8; }
+    100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+.card {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 580px;
+    padding: 35px 23px;
+    text-align: center;
+    border: 1px solid rgba(255,220,240,.65);
+    border-radius: 28px;
+    background: rgba(255,220,238,.13);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 45px rgba(255,180,215,.3);
+}
+
+.crown { font-size: 43px; }
+
+h1 {
+    font-family: 'Great Vibes',cursive;
+    font-size: clamp(48px,12vw,70px);
+    color: #ffe1ed;
+    font-weight: normal;
+    margin: 12px 0;
+    text-shadow: 0 0 18px #ffb6d5;
+}
+
+.subtitle {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #ffe1ed;
+    margin-bottom: 30px;
+}
+
+.message {
+    font-size: 14px;
+    line-height: 2.05;
+    font-weight: 300;
+    color: #fff5fa;
+}
+
+strong { color: #ffd0e5; }
+
+.line {
+    height: 1px;
+    width: 65px;
+    background: #ffd1e5;
+    margin: 27px auto;
+}
+
+.signature {
+    font-family: 'Great Vibes',cursive;
+    font-size: 39px;
+    color: #ffe1ed;
+    margin: 15px 0;
+}
+
+button {
+    margin-top: 22px;
+    padding: 13px 24px;
+    border: 1px solid #ffe1ed;
+    border-radius: 30px;
+    background: #d95691;
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+button:active { transform: scale(.96); }
+
+#surprise {
+    display: none;
+    margin-top: 23px;
+    padding: 17px;
+    border-radius: 18px;
+    background: rgba(255,220,240,.12);
+    font-size: 13px;
+    line-height: 1.9;
+    color: #ffe6f0;
+}
+
+footer {
+    font-size: 11px;
+    color: #ffd9e9;
+    margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<main class="card">
+
+<div class="crown">👑</div>
+
+<h1>Minha Deusa Grega</h1>
+
+<div class="subtitle">UMA MULHER INESQUECÍVEL ❤️</div>
+
+<div class="message">
+
+Meu amor...
+
+<br><br>
+
+Talvez você ainda não tenha dimensão do quanto
+é especial para mim. São apenas dois dias
+desde que começamos nosso namoro, mas
+já tenho tantos motivos para sorrir
+só por ter você na minha vida.
+
+<br><br>
+
+Se existisse uma deusa na mitologia grega
+capaz de reunir toda a beleza do universo,
+eu tenho certeza de que seria você.
+
+<br><br>
+
+Mas não é somente sua beleza que me encanta.
+É seu jeitinho, sua existência e a maneira
+como você consegue deixar meu mundo
+mais bonito mesmo estando tão longe.
+
+<br><br>
+
+A distância hoje impede que eu segure sua mão,
+olhe nos seus olhos e te abrace bem forte.
+Mas não impede que eu pense em você,
+que sinta sua falta e que queira construir
+algo verdadeiro ao seu lado.
+
+<br><br>
+
+Não quero que minhas palavras sejam
+apenas promessas bonitas. Quero demonstrar
+meu amor nas pequenas atitudes, cuidar de você,
+respeitar seus sentimentos e fazer você
+se sentir especial todos os dias.
+
+<br><br>
+
+Eu sei que nossa história está apenas começando,
+e não precisamos ter pressa para viver tudo.
+Quero conhecer cada detalhe seu,
+compartilhar momentos, colecionar sorrisos
+e transformar a distância em apenas
+um detalhe da nossa história.
+
+<br><br>
+
+<strong>
+Você é minha deusa, minha menina linda,
+minha escolha e uma das surpresas
+mais bonitas que a vida me trouxe.
+</strong>
+
+<br><br>
+
+Se eu pudesse escolher novamente,
+entre todas as estrelas do céu,
+meus olhos ainda procurariam você.
+
+</div>
+
+<div class="line"></div>
+
+<div style="font-size:30px">💗</div>
+
+<div class="signature">Com amor, para você...</div>
+
+<button onclick="surpresa()">Abra seu presente 💌</button>
+
+<div id="surprise">
+Mesmo com quilômetros entre nós,
+existe alguém aqui que está contando
+os dias para poder te abraçar.
+
+<br><br>
+
+Que esses dois dias sejam apenas
+o primeiro capítulo de uma história
+linda, sincera e cheia de amor.
+
+<br><br>
+
+<strong>Eu escolheria você mil vezes! ❤️</strong>
+</div>
+
+<footer>
+Feito especialmente para a minha deusa grega 🌷
+<br>
+27 de dezembro de 2026
+</footer>
+
+</main>
+
+<script>
+function surpresa() {
+    const el = document.getElementById("surprise");
+    el.style.display = el.style.display === "block" ? "none" : "block";
+}
+
+const area = document.getElementById("hearts");
+
+for (let i = 0; i < 25; i++) {
+    const h = document.createElement("div");
+    h.className = "heart";
+    h.textContent = "❤";
+    h.style.left = Math.random() * 100 + "%";
+    h.style.animationDelay = Math.random() * 9 + "s";
+    h.style.fontSize = (12 + Math.random() * 20) + "px";
+    area.appendChild(h);
+}
+</script>
+
+</body>
+</html>
